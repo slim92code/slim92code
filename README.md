@@ -5,8 +5,7 @@
 I investigate alerts, write detections, and attack my own lab to see whether they really fire. Before security I taught
 English and physical education in China.
 
-[LinkedIn](https://www.linkedin.com/in/stevan92mrksic/) ·
-[Video walkthrough](https://www.youtube.com/playlist?list=PLL1zKaMLDyG24fX3g8Ck42y_e6nPrRU4-)
+[LinkedIn](https://www.linkedin.com/in/stevan92mrksic/)
 
 ## Start here
 
