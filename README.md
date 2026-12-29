@@ -1,6 +1,6 @@
 # Stevan Mrkšić
 
-**Junior SOC Analyst, looking for a first role in Belgrade or remote.**
+**Junior SOC Analyst, looking for a first role in Serbia or remote.**
 
 I investigate alerts, write detections, and attack my own lab to see whether they really fire. Before security I taught
 English and physical education in China.
